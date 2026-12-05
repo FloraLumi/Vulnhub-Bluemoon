@@ -19,7 +19,6 @@ Before launching any scans, I started the BlueMoon target virtual machine and ch
 
 Next, I ran an Nmap ping scan (`nmap -sn 192.168.100.0/24`) to discover active hosts on the local subnet without probing ports, identifying the target VM at `192.168.100.77` (Oracle VirtualBox NIC `08:00:27:55:8E:05`).
 
-<img width="850" height="78" alt="nmap -sn command" src="https://github.com/user-attachments/assets/8356abf6-6a00-40ef-bb40-13a2782b0c92" />
 <img width="808" height="125" alt="nmap -sn discovered target 192.168.100.77" src="https://github.com/user-attachments/assets/f06d365a-691a-44b0-b699-4d07dc45cfdf" />
 
 ---
